@@ -6,3 +6,4 @@ Source: SDS - Global Restriction Phase II V1.1.docx (YANG MING). Functions from 
 - 02.12.2026 | HARD RULE from user: show every table in full in chat before/after writing it (added to SKILL.md). Showing 3.x tables of Rule Group now.
 - 02.12.2026 | Rule Group: removed tooltip remarks and '"-" for a new record' remarks (rule added to column-rules.md); rebuilt.
 - 02.12.2026 | Rule Group: 3.x UI Validation reworded to house style (approved); Remarks cleared except date format / Default 25. HARD RULE added: follow house rules, never improvise. Rebuilt.
+- 02.12.2026 | Rule Group: 2.2 events rewritten to house style (approved, 22 rows). Rebuilt.

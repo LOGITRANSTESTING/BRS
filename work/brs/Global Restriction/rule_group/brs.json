@@ -90,148 +90,155 @@
   {
    "section": "Main Screen",
    "event_type": "Drag and Drop",
-   "description": "Groups the grid rows by the dragged column",
+   "description": "Groups the data grid rows by the dragged column",
    "triggered_when": "User drags a column header to the \"Drag a column header and drop it here to group by that column\" bar",
    "remarks": ""
   },
   {
    "section": "Main Screen",
    "event_type": "Button Click (Paging)",
-   "description": "Moves to the first, previous, next, last or selected page of the grid",
+   "description": "Moves to the first, previous, selected, next or last page",
    "triggered_when": "User clicks a paging button or page number",
    "remarks": ""
   },
   {
    "section": "Main Screen",
-   "event_type": "On Change",
-   "description": "Changes the number of rows shown per page",
-   "triggered_when": "User selects a value in \"items per page\"",
-   "remarks": "Default 25"
+   "event_type": "On Change (Items per page)",
+   "description": "Changes the number of records shown per page",
+   "triggered_when": "User selects a value in the Items per page drop down",
+   "remarks": ""
   },
   {
    "section": "Main Screen",
-   "event_type": "Icon Click (Close tab)",
+   "event_type": "Icon Click (Close)",
    "description": "Closes the Rule Groups tab",
    "triggered_when": "User clicks × on the Rule Groups tab",
    "remarks": ""
   },
   {
    "section": "Add",
-   "event_type": "Button Click",
-   "description": "Opens the blank Rule Groups pop-up",
-   "triggered_when": "User clicks + Add",
+   "event_type": "Button Click (Add)",
+   "description": "Opens the Rule Groups pop-up to add a new Rule Group",
+   "triggered_when": "User clicks Add",
    "remarks": ""
   },
   {
    "section": "Add",
    "event_type": "Icon Click (Edit Process)",
-   "description": "Opens the condition builder (AND / OR, Add Filter, Add Group, View) beside an expression panel",
-   "triggered_when": "User clicks the Edit Process icon after selecting Rule Object and Object Key Column",
+   "description": "Opens the condition builder to build the Object Default Condition",
+   "triggered_when": "User clicks the Edit Process icon",
    "remarks": ""
   },
   {
    "section": "Add",
-   "event_type": "Button Click",
-   "description": "AND / OR: sets how the filters in the group are joined",
-   "triggered_when": "User clicks AND or OR in the condition builder",
+   "event_type": "Button Click (AND / OR)",
+   "description": "Joins the filters with AND or OR",
+   "triggered_when": "User clicks AND or OR",
    "remarks": ""
   },
   {
    "section": "Add",
-   "event_type": "Button Click",
-   "description": "Add Filter: adds a filter row (column, operator, value) from the Rule Object's columns",
+   "event_type": "Button Click (Add Filter)",
+   "description": "Adds a new filter",
    "triggered_when": "User clicks Add Filter",
    "remarks": ""
   },
   {
    "section": "Add",
-   "event_type": "Button Click",
-   "description": "Add Group: adds a nested AND / OR group",
+   "event_type": "Button Click (Add Group)",
+   "description": "Adds a new group",
    "triggered_when": "User clicks Add Group",
    "remarks": ""
   },
   {
    "section": "Add",
    "event_type": "Icon Click (Remove)",
-   "description": "Removes the group or filter",
-   "triggered_when": "User clicks the red ×",
+   "description": "Removes the group",
+   "triggered_when": "User clicks the × icon of the group",
    "remarks": ""
   },
   {
    "section": "Add",
-   "event_type": "Button Click",
-   "description": "View: shows the built where condition in the expression panel",
+   "event_type": "Button Click (View)",
+   "description": "Shows the built condition in the expression panel",
    "triggered_when": "User clicks View",
    "remarks": ""
   },
   {
    "section": "Add",
-   "event_type": "Button Click",
-   "description": "Validate: validates the built where condition; if valid it is moved to Object Default Condition",
+   "event_type": "Button Click (Validate)",
+   "description": "Validates the built condition; if valid it can be saved",
    "triggered_when": "User clicks Validate after building the condition",
    "remarks": ""
   },
   {
    "section": "Add",
-   "event_type": "Button Click",
-   "description": "Return: closes the condition builder and goes back to the pop-up",
+   "event_type": "Button Click (Return)",
+   "description": "Returns to the Rule Groups pop-up",
    "triggered_when": "User clicks Return",
    "remarks": ""
   },
   {
    "section": "Add",
-   "event_type": "Button Click",
-   "description": "Submit: saves the new Rule Group and shows it in the grid",
-   "triggered_when": "User clicks Submit after entering the values",
+   "event_type": "Button Click (Submit)",
+   "description": "Saves the new Rule Group",
+   "triggered_when": "User clicks Submit after input all the column values",
    "remarks": "\"Record inserted successfully\""
   },
   {
    "section": "Add",
    "event_type": "Icon Click (Close)",
-   "description": "Closes the pop-up without saving",
+   "description": "Closes the Rule Groups pop-up",
    "triggered_when": "User clicks × on the pop-up",
    "remarks": ""
   },
   {
    "section": "Edit",
    "event_type": "Icon Click (Edit)",
-   "description": "Opens the Rule Groups pop-up with the selected record's values",
-   "triggered_when": "User clicks the Edit (pencil) icon on a grid row",
+   "description": "Opens the Rule Groups pop-up to edit the selected Rule Group",
+   "triggered_when": "User clicks the Edit icon of a Rule Group",
    "remarks": ""
   },
   {
    "section": "Edit",
-   "event_type": "Button Click",
-   "description": "Submit: saves the changes to the Rule Group",
-   "triggered_when": "User clicks Submit after changing the values",
+   "event_type": "Button Click (Submit)",
+   "description": "Saves the selected Rule Group",
+   "triggered_when": "User clicks Submit after changing the column values",
    "remarks": ""
   },
   {
    "section": "Delete",
    "event_type": "Icon Click (Delete)",
    "description": "Shows the delete confirmation alert",
-   "triggered_when": "User clicks the Delete (bin) icon on a grid row",
+   "triggered_when": "User clicks the Delete icon of a Rule Group",
    "remarks": "\"Are you sure you want to delete this record?\""
   },
   {
    "section": "Delete",
-   "event_type": "Button Click",
-   "description": "Ok: deletes the record; Cancel: closes the alert without deleting",
-   "triggered_when": "User clicks Ok or Cancel on the alert",
+   "event_type": "Button Click (Ok)",
+   "description": "Deletes the selected Rule Group",
+   "triggered_when": "User clicks Ok in the confirmation alert",
+   "remarks": ""
+  },
+  {
+   "section": "Delete",
+   "event_type": "Button Click (Cancel)",
+   "description": "Closes the alert without deleting",
+   "triggered_when": "User clicks Cancel in the confirmation alert",
    "remarks": ""
   },
   {
    "section": "Copy",
    "event_type": "Icon Click (Copy)",
-   "description": "Opens the Rule Groups pop-up filled with the selected record's values",
-   "triggered_when": "User clicks the Copy icon on a grid row",
+   "description": "Opens the Rule Groups pop-up with the values of the selected Rule Group",
+   "triggered_when": "User clicks the Copy icon of a Rule Group",
    "remarks": ""
   },
   {
    "section": "Copy",
-   "event_type": "Button Click",
-   "description": "Submit: saves the copied values as a new Rule Group",
-   "triggered_when": "User clicks Submit after changing the values",
+   "event_type": "Button Click (Submit)",
+   "description": "Saves as a new Rule Group",
+   "triggered_when": "User clicks Submit after changing the column values",
    "remarks": ""
   }
  ],
