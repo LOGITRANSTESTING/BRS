@@ -1,0 +1,837 @@
+{
+ "template": "template/BRS_Sample_Accept_Release.docx",
+ "company": "YANG MING MARINE TRANSPORT CORP.",
+ "module": "Global Restriction",
+ "module_line": "",
+ "function": "Rule Group",
+ "version": "01.01",
+ "date": "02/12/2026",
+ "history": [
+  {
+   "date": "02.12.2026",
+   "version": "V01.01",
+   "author": "Appsara",
+   "description": "Initial version created based on the confirmed screen designs"
+  }
+ ],
+ "purpose": "This document explains the purpose of Global Restriction's Global Restrictions Masters Rule Group details.",
+ "images": [
+  {
+   "section": "Main Screen",
+   "file": "work/brs/Global Restriction/rule_group/img/01_Rule_Group_1.png",
+   "caption": "Image I"
+  },
+  {
+   "section": "Add",
+   "file": "work/brs/Global Restriction/rule_group/img/02_Rule_Group_Add_1.png",
+   "caption": "Image II"
+  },
+  {
+   "section": "Add",
+   "file": "work/brs/Global Restriction/rule_group/img/03_Rule_Group_Add_Condition_Filter.png",
+   "caption": "Image III"
+  },
+  {
+   "section": "Add",
+   "file": "work/brs/Global Restriction/rule_group/img/04_Rule_Group_Add_Condition_Filter1.png",
+   "caption": "Image IV"
+  },
+  {
+   "section": "Add",
+   "file": "work/brs/Global Restriction/rule_group/img/05_Rule_Group_Add_Submit_Success.png",
+   "caption": "Image V"
+  },
+  {
+   "section": "Edit",
+   "file": "work/brs/Global Restriction/rule_group/img/06_Rule_Group_Edit.png",
+   "caption": "Image VI"
+  },
+  {
+   "section": "Edit",
+   "file": "work/brs/Global Restriction/rule_group/img/07_Rule_Group_Edit_Popup.png",
+   "caption": "Image VII"
+  },
+  {
+   "section": "Delete",
+   "file": "work/brs/Global Restriction/rule_group/img/08_Rule_Group_Delete.png",
+   "caption": "Image VIII"
+  },
+  {
+   "section": "Delete",
+   "file": "work/brs/Global Restriction/rule_group/img/09_Rule_Group_Delete_Alert.png",
+   "caption": "Image IX"
+  },
+  {
+   "section": "Copy",
+   "file": "work/brs/Global Restriction/rule_group/img/10_Rule_Group_Copy.png",
+   "caption": "Image X"
+  },
+  {
+   "section": "Copy",
+   "file": "work/brs/Global Restriction/rule_group/img/11_Rule_Group_Copy_Popup.png",
+   "caption": "Image XI"
+  }
+ ],
+ "features": [
+  {
+   "section": "Main Screen"
+  },
+  "This Group header table will have the object name [View which can be join of many tables as per requirement].",
+  "Default where condition to be applied can also be mentioned here. User can select the columns and conditions to build where clause.",
+  "Screen will have the following columns: Rule Group Code, Rule Group Name, Rule Object, Object Default Condition, Object Key Column and Remarks.",
+  {
+   "section": "Add"
+  },
+  "User can input the Rule Group Code and Name. User can select the existing object [View] and related key column.",
+  "User can either enter the default condition or else option provided to select the column from the objects and user can build the where condition.",
+  "Once user build where condition, it can be validated using the validate button. If valid then it can be saved."
+ ],
+ "events": [
+  {
+   "section": "Main Screen",
+   "event_type": "Drag and Drop",
+   "description": "Groups the grid rows by the dragged column",
+   "triggered_when": "User drags a column header to the \"Drag a column header and drop it here to group by that column\" bar",
+   "remarks": ""
+  },
+  {
+   "section": "Main Screen",
+   "event_type": "Button Click (Paging)",
+   "description": "Moves to the first, previous, next, last or selected page of the grid",
+   "triggered_when": "User clicks a paging button or page number",
+   "remarks": ""
+  },
+  {
+   "section": "Main Screen",
+   "event_type": "On Change",
+   "description": "Changes the number of rows shown per page",
+   "triggered_when": "User selects a value in \"items per page\"",
+   "remarks": "Default 25"
+  },
+  {
+   "section": "Main Screen",
+   "event_type": "Icon Click (Close tab)",
+   "description": "Closes the Rule Groups tab",
+   "triggered_when": "User clicks × on the Rule Groups tab",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click",
+   "description": "Opens the blank Rule Groups pop-up",
+   "triggered_when": "User clicks + Add",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Icon Click (Edit Process)",
+   "description": "Opens the condition builder (AND / OR, Add Filter, Add Group, View) beside an expression panel",
+   "triggered_when": "User clicks the Edit Process icon after selecting Rule Object and Object Key Column",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click",
+   "description": "AND / OR: sets how the filters in the group are joined",
+   "triggered_when": "User clicks AND or OR in the condition builder",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click",
+   "description": "Add Filter: adds a filter row (column, operator, value) from the Rule Object's columns",
+   "triggered_when": "User clicks Add Filter",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click",
+   "description": "Add Group: adds a nested AND / OR group",
+   "triggered_when": "User clicks Add Group",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Icon Click (Remove)",
+   "description": "Removes the group or filter",
+   "triggered_when": "User clicks the red ×",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click",
+   "description": "View: shows the built where condition in the expression panel",
+   "triggered_when": "User clicks View",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click",
+   "description": "Validate: validates the built where condition; if valid it is moved to Object Default Condition",
+   "triggered_when": "User clicks Validate after building the condition",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click",
+   "description": "Return: closes the condition builder and goes back to the pop-up",
+   "triggered_when": "User clicks Return",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click",
+   "description": "Submit: saves the new Rule Group and shows it in the grid",
+   "triggered_when": "User clicks Submit after entering the values",
+   "remarks": "\"Record inserted successfully\""
+  },
+  {
+   "section": "Add",
+   "event_type": "Icon Click (Close)",
+   "description": "Closes the pop-up without saving",
+   "triggered_when": "User clicks × on the pop-up",
+   "remarks": ""
+  },
+  {
+   "section": "Edit",
+   "event_type": "Icon Click (Edit)",
+   "description": "Opens the Rule Groups pop-up with the selected record's values",
+   "triggered_when": "User clicks the Edit (pencil) icon on a grid row",
+   "remarks": "Tooltip \"Edit\""
+  },
+  {
+   "section": "Edit",
+   "event_type": "Button Click",
+   "description": "Submit: saves the changes to the Rule Group",
+   "triggered_when": "User clicks Submit after changing the values",
+   "remarks": ""
+  },
+  {
+   "section": "Delete",
+   "event_type": "Icon Click (Delete)",
+   "description": "Shows the delete confirmation alert",
+   "triggered_when": "User clicks the Delete (bin) icon on a grid row",
+   "remarks": "\"Are you sure you want to delete this record?\""
+  },
+  {
+   "section": "Delete",
+   "event_type": "Button Click",
+   "description": "Ok: deletes the record; Cancel: closes the alert without deleting",
+   "triggered_when": "User clicks Ok or Cancel on the alert",
+   "remarks": ""
+  },
+  {
+   "section": "Copy",
+   "event_type": "Icon Click (Copy)",
+   "description": "Opens the Rule Groups pop-up filled with the selected record's values",
+   "triggered_when": "User clicks the Copy icon on a grid row",
+   "remarks": "Tooltip \"Copy\""
+  },
+  {
+   "section": "Copy",
+   "event_type": "Button Click",
+   "description": "Submit: saves the copied values as a new Rule Group",
+   "triggered_when": "User clicks Submit after changing the values",
+   "remarks": ""
+  }
+ ],
+ "search_title": "",
+ "search": [],
+ "display_title": "",
+ "drop_display": false,
+ "display": [],
+ "extra_tables": [],
+ "tables": [
+  {
+   "title": "Main Screen - Data Grid",
+   "rows": [
+    {
+     "name": "Add",
+     "type": "Button",
+     "ui": "Opens the Rule Groups pop-up to add a new Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Edit",
+     "type": "Icon",
+     "ui": "Opens the selected Rule Group in the pop-up for editing",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Delete",
+     "type": "Icon",
+     "ui": "Deletes the selected Rule Group after confirmation",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Copy",
+     "type": "Icon",
+     "ui": "Opens a copy of the selected Rule Group in the pop-up",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group Code",
+     "type": "Display Item",
+     "ui": "Rule Group Code of the record",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group Name",
+     "type": "Display Item",
+     "ui": "Rule Group Name of the record",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Object",
+     "type": "Display Item",
+     "ui": "Object / view the Rule Group is built on",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Object Default Condition",
+     "type": "Display Item",
+     "ui": "Default where condition of the Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Object Key Column",
+     "type": "Display Item",
+     "ui": "Key column of the Rule Object",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Remarks",
+     "type": "Display Item",
+     "ui": "Remarks of the Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created By",
+     "type": "Display Item",
+     "ui": "User who created the record",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created On",
+     "type": "Display Item",
+     "ui": "Date and time the record was created",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy HH:mm:ss"
+    },
+    {
+     "name": "Modified By",
+     "type": "Display Item",
+     "ui": "User who last modified the record",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified On",
+     "type": "Display Item",
+     "ui": "Date and time the record was last modified",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy HH:mm:ss"
+    },
+    {
+     "name": "Paging",
+     "type": "Button",
+     "ui": "First / Previous / page number / Next / Last",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Items per page",
+     "type": "Single Select Drop Down",
+     "ui": "Select the number of rows per page",
+     "db": "",
+     "values": "25",
+     "remarks": "Default 25"
+    }
+   ]
+  },
+  {
+   "title": "Add",
+   "rows": []
+  },
+  {
+   "title": "Add - Rule Groups Pop-up",
+   "level": 3,
+   "rows": [
+    {
+     "name": "Rule Group Code",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Group Code (shown blank)",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group Name",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Group Name (shown blank)",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Object",
+     "type": "Auto Populate",
+     "ui": "Select the Rule Object (existing object / view) from the list",
+     "db": "",
+     "values": "",
+     "remarks": "Placeholder \"Select Rule Object\""
+    },
+    {
+     "name": "Object Key Column",
+     "type": "Auto Populate",
+     "ui": "Based on selected Rule Object, select the related key column from the list",
+     "db": "",
+     "values": "",
+     "remarks": "Placeholder \"Select Object Key Column\""
+    },
+    {
+     "name": "Remarks",
+     "type": "Alphanumeric",
+     "ui": "Input Remarks for the Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Help (? icon)",
+     "type": "Icon",
+     "ui": "Shows help text for the field next to it",
+     "db": "",
+     "values": "",
+     "remarks": "One beside each field label"
+    },
+    {
+     "name": "Object Default Condition",
+     "type": "Text Area",
+     "ui": "Input the default where condition directly, or build it with the Edit Process icon",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Edit Process",
+     "type": "Icon",
+     "ui": "Opens the condition builder to build the where condition from the Rule Object's columns",
+     "db": "",
+     "values": "",
+     "remarks": "Tooltip \"Edit Process\""
+    },
+    {
+     "name": "Created By",
+     "type": "Display Item",
+     "ui": "User who created the record",
+     "db": "",
+     "values": "",
+     "remarks": "\"-\" for a new record"
+    },
+    {
+     "name": "Created On",
+     "type": "Display Item",
+     "ui": "Date and time the record was created (dd/MM/yyyy HH:mm:ss)",
+     "db": "",
+     "values": "",
+     "remarks": "\"-\" for a new record"
+    },
+    {
+     "name": "Modified By",
+     "type": "Display Item",
+     "ui": "User who last modified the record",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified On",
+     "type": "Display Item",
+     "ui": "Date and time the record was last modified (dd/MM/yyyy HH:mm:ss)",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Submit",
+     "type": "Button",
+     "ui": "After input all the values, the new Rule Group is saved and shown in the grid",
+     "db": "",
+     "values": "",
+     "remarks": "\"Record inserted successfully\""
+    },
+    {
+     "name": "Close (× icon)",
+     "type": "Icon",
+     "ui": "Closes the Rule Groups pop-up without saving",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ]
+  },
+  {
+   "title": "Add - Condition Builder",
+   "level": 3,
+   "rows": [
+    {
+     "name": "AND / OR",
+     "type": "Button",
+     "ui": "Select how the filters in the group are joined",
+     "db": "",
+     "values": "AND / OR",
+     "remarks": ""
+    },
+    {
+     "name": "Add Filter",
+     "type": "Button",
+     "ui": "Adds a filter row (column, operator, value)",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Add Group",
+     "type": "Button",
+     "ui": "Adds a nested AND / OR group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Remove (× icon)",
+     "type": "Icon",
+     "ui": "Removes the group or filter",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "View",
+     "type": "Button",
+     "ui": "Shows the built where condition in the expression panel",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Expression Panel",
+     "type": "Display Item",
+     "ui": "Built where condition",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Return",
+     "type": "Button",
+     "ui": "Closes the condition builder and returns to the pop-up",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Validate",
+     "type": "Button",
+     "ui": "Validates the built where condition; if valid it can be saved",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ]
+  },
+  {
+   "title": "Edit - Rule Groups Pop-up",
+   "rows": [
+    {
+     "name": "Rule Group Code",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Group Code (shown filled with the selected record's values)",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group Name",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Group Name (shown filled with the selected record's values)",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Object",
+     "type": "Auto Populate",
+     "ui": "Select the Rule Object (existing object / view) from the list",
+     "db": "",
+     "values": "",
+     "remarks": "Placeholder \"Select Rule Object\""
+    },
+    {
+     "name": "Object Key Column",
+     "type": "Auto Populate",
+     "ui": "Based on selected Rule Object, select the related key column from the list",
+     "db": "",
+     "values": "",
+     "remarks": "Placeholder \"Select Object Key Column\""
+    },
+    {
+     "name": "Remarks",
+     "type": "Alphanumeric",
+     "ui": "Input Remarks for the Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Help (? icon)",
+     "type": "Icon",
+     "ui": "Shows help text for the field next to it",
+     "db": "",
+     "values": "",
+     "remarks": "One beside each field label"
+    },
+    {
+     "name": "Object Default Condition",
+     "type": "Text Area",
+     "ui": "Input the default where condition directly, or build it with the Edit Process icon",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Edit Process",
+     "type": "Icon",
+     "ui": "Opens the condition builder to build the where condition from the Rule Object's columns",
+     "db": "",
+     "values": "",
+     "remarks": "Tooltip \"Edit Process\""
+    },
+    {
+     "name": "Created By",
+     "type": "Display Item",
+     "ui": "User who created the record",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created On",
+     "type": "Display Item",
+     "ui": "Date and time the record was created (dd/MM/yyyy HH:mm:ss)",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified By",
+     "type": "Display Item",
+     "ui": "User who last modified the record",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified On",
+     "type": "Display Item",
+     "ui": "Date and time the record was last modified (dd/MM/yyyy HH:mm:ss)",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Submit",
+     "type": "Button",
+     "ui": "Saves the changes to the selected Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Close (× icon)",
+     "type": "Icon",
+     "ui": "Closes the Rule Groups pop-up without saving",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ]
+  },
+  {
+   "title": "Delete - Alert",
+   "rows": [
+    {
+     "name": "Alert message",
+     "type": "Display Item",
+     "ui": "Asks the user to confirm the delete",
+     "db": "",
+     "values": "\"Are you sure you want to delete this record?\"",
+     "remarks": ""
+    },
+    {
+     "name": "Ok",
+     "type": "Button",
+     "ui": "Deletes the selected Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Cancel",
+     "type": "Button",
+     "ui": "Closes the alert without deleting",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ]
+  },
+  {
+   "title": "Copy - Rule Groups Pop-up",
+   "rows": [
+    {
+     "name": "Rule Group Code",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Group Code (shown filled with the copied record's values)",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group Name",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Group Name (shown filled with the copied record's values)",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Object",
+     "type": "Auto Populate",
+     "ui": "Select the Rule Object (existing object / view) from the list",
+     "db": "",
+     "values": "",
+     "remarks": "Placeholder \"Select Rule Object\""
+    },
+    {
+     "name": "Object Key Column",
+     "type": "Auto Populate",
+     "ui": "Based on selected Rule Object, select the related key column from the list",
+     "db": "",
+     "values": "",
+     "remarks": "Placeholder \"Select Object Key Column\""
+    },
+    {
+     "name": "Remarks",
+     "type": "Alphanumeric",
+     "ui": "Input Remarks for the Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Help (? icon)",
+     "type": "Icon",
+     "ui": "Shows help text for the field next to it",
+     "db": "",
+     "values": "",
+     "remarks": "One beside each field label"
+    },
+    {
+     "name": "Object Default Condition",
+     "type": "Text Area",
+     "ui": "Input the default where condition directly, or build it with the Edit Process icon",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Edit Process",
+     "type": "Icon",
+     "ui": "Opens the condition builder to build the where condition from the Rule Object's columns",
+     "db": "",
+     "values": "",
+     "remarks": "Tooltip \"Edit Process\""
+    },
+    {
+     "name": "Created By",
+     "type": "Display Item",
+     "ui": "User who created the record",
+     "db": "",
+     "values": "",
+     "remarks": "Shown from the copied record"
+    },
+    {
+     "name": "Created On",
+     "type": "Display Item",
+     "ui": "Date and time the record was created (dd/MM/yyyy HH:mm:ss)",
+     "db": "",
+     "values": "",
+     "remarks": "Shown from the copied record"
+    },
+    {
+     "name": "Modified By",
+     "type": "Display Item",
+     "ui": "User who last modified the record",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified On",
+     "type": "Display Item",
+     "ui": "Date and time the record was last modified (dd/MM/yyyy HH:mm:ss)",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Submit",
+     "type": "Button",
+     "ui": "Saves the copied values as a new Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Close (× icon)",
+     "type": "Icon",
+     "ui": "Closes the Rule Groups pop-up without saving",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ]
+  }
+ ],
+ "possible_values_column": false,
+ "references": [],
+ "assumptions": []
+}
