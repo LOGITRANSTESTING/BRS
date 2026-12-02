@@ -73,3 +73,5 @@ These are the house item types, settled by the user on Voyage Update (depot cros
 - `events` rows: event_type, description, triggered_when, remarks
 
 - Event Type "Icon Click (<icon name>)": a grid icon that opens a pop-up, named as the pop-up's title, e.g. "Icon Click (Container History Arrangement icon)" (settled on Container Redelivery). 2.2 may be split per radio button selection (2.2.1 Offhire Instruct, 2.2.2 Pre sales Instruct, 2.2.3 Arrange) via the events "section" key.
+
+- Remarks never mention tooltips (e.g. Tooltip "Edit Process") or the "-" shown in empty display fields (e.g. "\"-\" for a new record") - in tables and in 2.2 events (settled on Global Restriction - Rule Group).

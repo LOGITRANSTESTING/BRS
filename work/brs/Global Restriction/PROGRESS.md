@@ -4,3 +4,4 @@ Source: SDS - Global Restriction Phase II V1.1.docx (YANG MING). Functions from 
 - 02.12.2026 | Rule Group | USER DECISION: use the user's 11 screenshots (not SDS images), sub-headings Main Screen / Add / Edit / Delete / Copy; SDS used for 2.1 Features & Functionalities only. SDS images dropped.
 - 02.12.2026 | Rule Group | brs.json written (2.1 from SDS for Main Screen + Add; 2.2 and 3.x per sub-heading from screenshots; DB Validation blank). Built output/Global Restriction/BRS - Global Restriction - Rule Group V_1.0.docx (32 pages, render checked). Next: user review; then Rules, Rule Criteria.
 - 02.12.2026 | HARD RULE from user: show every table in full in chat before/after writing it (added to SKILL.md). Showing 3.x tables of Rule Group now.
+- 02.12.2026 | Rule Group: removed tooltip remarks and '"-" for a new record' remarks (rule added to column-rules.md); rebuilt.

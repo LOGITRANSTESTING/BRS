@@ -197,7 +197,7 @@
    "event_type": "Icon Click (Edit)",
    "description": "Opens the Rule Groups pop-up with the selected record's values",
    "triggered_when": "User clicks the Edit (pencil) icon on a grid row",
-   "remarks": "Tooltip \"Edit\""
+   "remarks": ""
   },
   {
    "section": "Edit",
@@ -225,7 +225,7 @@
    "event_type": "Icon Click (Copy)",
    "description": "Opens the Rule Groups pop-up filled with the selected record's values",
    "triggered_when": "User clicks the Copy icon on a grid row",
-   "remarks": "Tooltip \"Copy\""
+   "remarks": ""
   },
   {
    "section": "Copy",
@@ -445,7 +445,7 @@
      "ui": "Opens the condition builder to build the where condition from the Rule Object's columns",
      "db": "",
      "values": "",
-     "remarks": "Tooltip \"Edit Process\""
+     "remarks": ""
     },
     {
      "name": "Created By",
@@ -453,7 +453,7 @@
      "ui": "User who created the record",
      "db": "",
      "values": "",
-     "remarks": "\"-\" for a new record"
+     "remarks": ""
     },
     {
      "name": "Created On",
@@ -461,7 +461,7 @@
      "ui": "Date and time the record was created (dd/MM/yyyy HH:mm:ss)",
      "db": "",
      "values": "",
-     "remarks": "\"-\" for a new record"
+     "remarks": ""
     },
     {
      "name": "Modified By",
@@ -632,7 +632,7 @@
      "ui": "Opens the condition builder to build the where condition from the Rule Object's columns",
      "db": "",
      "values": "",
-     "remarks": "Tooltip \"Edit Process\""
+     "remarks": ""
     },
     {
      "name": "Created By",
@@ -778,7 +778,7 @@
      "ui": "Opens the condition builder to build the where condition from the Rule Object's columns",
      "db": "",
      "values": "",
-     "remarks": "Tooltip \"Edit Process\""
+     "remarks": ""
     },
     {
      "name": "Created By",
