@@ -256,7 +256,7 @@
     {
      "name": "Edit",
      "type": "Icon",
-     "ui": "Opens the selected Rule Group in the pop-up for editing",
+     "ui": "Opens the Rule Groups pop-up to edit the selected Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -272,7 +272,7 @@
     {
      "name": "Copy",
      "type": "Icon",
-     "ui": "Opens a copy of the selected Rule Group in the pop-up",
+     "ui": "Opens the Rule Groups pop-up with the values of the selected Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -280,7 +280,7 @@
     {
      "name": "Rule Group Code",
      "type": "Display Item",
-     "ui": "Rule Group Code of the record",
+     "ui": "Rule Group Code of the Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -288,7 +288,7 @@
     {
      "name": "Rule Group Name",
      "type": "Display Item",
-     "ui": "Rule Group Name of the record",
+     "ui": "Rule Group Name of the Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -296,7 +296,7 @@
     {
      "name": "Rule Object",
      "type": "Display Item",
-     "ui": "Object / view the Rule Group is built on",
+     "ui": "Rule Object of the Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -304,7 +304,7 @@
     {
      "name": "Object Default Condition",
      "type": "Display Item",
-     "ui": "Default where condition of the Rule Group",
+     "ui": "Object Default Condition of the Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -312,7 +312,7 @@
     {
      "name": "Object Key Column",
      "type": "Display Item",
-     "ui": "Key column of the Rule Object",
+     "ui": "Object Key Column of the Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -328,7 +328,7 @@
     {
      "name": "Created By",
      "type": "Display Item",
-     "ui": "User who created the record",
+     "ui": "User who created the Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -336,7 +336,7 @@
     {
      "name": "Created On",
      "type": "Display Item",
-     "ui": "Date and time the record was created",
+     "ui": "Date and time the Rule Group was created",
      "db": "",
      "values": "",
      "remarks": "dd/MM/yyyy HH:mm:ss"
@@ -344,7 +344,7 @@
     {
      "name": "Modified By",
      "type": "Display Item",
-     "ui": "User who last modified the record",
+     "ui": "User who last modified the Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -352,7 +352,7 @@
     {
      "name": "Modified On",
      "type": "Display Item",
-     "ui": "Date and time the record was last modified",
+     "ui": "Date and time the Rule Group was last modified",
      "db": "",
      "values": "",
      "remarks": "dd/MM/yyyy HH:mm:ss"
@@ -360,7 +360,7 @@
     {
      "name": "Paging",
      "type": "Button",
-     "ui": "First / Previous / page number / Next / Last",
+     "ui": "Moves to the first, previous, selected, next or last page",
      "db": "",
      "values": "",
      "remarks": ""
@@ -368,7 +368,7 @@
     {
      "name": "Items per page",
      "type": "Single Select Drop Down",
-     "ui": "Select the number of rows per page",
+     "ui": "Select items per page manually from drop down list",
      "db": "",
      "values": "25",
      "remarks": "Default 25"
@@ -386,7 +386,7 @@
     {
      "name": "Rule Group Code",
      "type": "Alphanumeric",
-     "ui": "Input Rule Group Code (shown blank)",
+     "ui": "Input Rule Group Code",
      "db": "",
      "values": "",
      "remarks": ""
@@ -394,7 +394,7 @@
     {
      "name": "Rule Group Name",
      "type": "Alphanumeric",
-     "ui": "Input Rule Group Name (shown blank)",
+     "ui": "Input Rule Group Name",
      "db": "",
      "values": "",
      "remarks": ""
@@ -402,23 +402,23 @@
     {
      "name": "Rule Object",
      "type": "Auto Populate",
-     "ui": "Select the Rule Object (existing object / view) from the list",
+     "ui": "Select Rule Object",
      "db": "",
      "values": "",
-     "remarks": "Placeholder \"Select Rule Object\""
+     "remarks": ""
     },
     {
      "name": "Object Key Column",
      "type": "Auto Populate",
-     "ui": "Based on selected Rule Object, select the related key column from the list",
+     "ui": "Select Object Key Column of the selected Rule Object",
      "db": "",
      "values": "",
-     "remarks": "Placeholder \"Select Object Key Column\""
+     "remarks": ""
     },
     {
      "name": "Remarks",
      "type": "Alphanumeric",
-     "ui": "Input Remarks for the Rule Group",
+     "ui": "Input Remarks",
      "db": "",
      "values": "",
      "remarks": ""
@@ -426,15 +426,15 @@
     {
      "name": "Help (? icon)",
      "type": "Icon",
-     "ui": "Shows help text for the field next to it",
+     "ui": "Shows the help text of the field",
      "db": "",
      "values": "",
-     "remarks": "One beside each field label"
+     "remarks": ""
     },
     {
      "name": "Object Default Condition",
      "type": "Text Area",
-     "ui": "Input the default where condition directly, or build it with the Edit Process icon",
+     "ui": "Input Object Default Condition or build it using Edit Process",
      "db": "",
      "values": "",
      "remarks": ""
@@ -442,7 +442,7 @@
     {
      "name": "Edit Process",
      "type": "Icon",
-     "ui": "Opens the condition builder to build the where condition from the Rule Object's columns",
+     "ui": "Opens the condition builder to build the Object Default Condition",
      "db": "",
      "values": "",
      "remarks": ""
@@ -450,7 +450,7 @@
     {
      "name": "Created By",
      "type": "Display Item",
-     "ui": "User who created the record",
+     "ui": "User who created the Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -458,7 +458,7 @@
     {
      "name": "Created On",
      "type": "Display Item",
-     "ui": "Date and time the record was created (dd/MM/yyyy HH:mm:ss)",
+     "ui": "Date and time the Rule Group was created",
      "db": "",
      "values": "",
      "remarks": ""
@@ -466,7 +466,7 @@
     {
      "name": "Modified By",
      "type": "Display Item",
-     "ui": "User who last modified the record",
+     "ui": "User who last modified the Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -474,7 +474,7 @@
     {
      "name": "Modified On",
      "type": "Display Item",
-     "ui": "Date and time the record was last modified (dd/MM/yyyy HH:mm:ss)",
+     "ui": "Date and time the Rule Group was last modified",
      "db": "",
      "values": "",
      "remarks": ""
@@ -482,7 +482,7 @@
     {
      "name": "Submit",
      "type": "Button",
-     "ui": "After input all the values, the new Rule Group is saved and shown in the grid",
+     "ui": "After input all the column values, saves the new Rule Group",
      "db": "",
      "values": "",
      "remarks": "\"Record inserted successfully\""
@@ -490,7 +490,7 @@
     {
      "name": "Close (× icon)",
      "type": "Icon",
-     "ui": "Closes the Rule Groups pop-up without saving",
+     "ui": "Closes the Rule Groups pop-up",
      "db": "",
      "values": "",
      "remarks": ""
@@ -504,7 +504,7 @@
     {
      "name": "AND / OR",
      "type": "Button",
-     "ui": "Select how the filters in the group are joined",
+     "ui": "Select AND or OR to join the filters",
      "db": "",
      "values": "AND / OR",
      "remarks": ""
@@ -512,7 +512,7 @@
     {
      "name": "Add Filter",
      "type": "Button",
-     "ui": "Adds a filter row (column, operator, value)",
+     "ui": "Adds a new filter",
      "db": "",
      "values": "",
      "remarks": ""
@@ -520,7 +520,7 @@
     {
      "name": "Add Group",
      "type": "Button",
-     "ui": "Adds a nested AND / OR group",
+     "ui": "Adds a new group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -528,7 +528,7 @@
     {
      "name": "Remove (× icon)",
      "type": "Icon",
-     "ui": "Removes the group or filter",
+     "ui": "Removes the group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -536,7 +536,7 @@
     {
      "name": "View",
      "type": "Button",
-     "ui": "Shows the built where condition in the expression panel",
+     "ui": "Shows the built condition",
      "db": "",
      "values": "",
      "remarks": ""
@@ -544,7 +544,7 @@
     {
      "name": "Expression Panel",
      "type": "Display Item",
-     "ui": "Built where condition",
+     "ui": "Built condition",
      "db": "",
      "values": "",
      "remarks": ""
@@ -552,7 +552,7 @@
     {
      "name": "Return",
      "type": "Button",
-     "ui": "Closes the condition builder and returns to the pop-up",
+     "ui": "Returns to the Rule Groups pop-up",
      "db": "",
      "values": "",
      "remarks": ""
@@ -560,7 +560,7 @@
     {
      "name": "Validate",
      "type": "Button",
-     "ui": "Validates the built where condition; if valid it can be saved",
+     "ui": "Validates the built condition; if valid it can be saved",
      "db": "",
      "values": "",
      "remarks": ""
@@ -573,7 +573,7 @@
     {
      "name": "Rule Group Code",
      "type": "Alphanumeric",
-     "ui": "Input Rule Group Code (shown filled with the selected record's values)",
+     "ui": "Input Rule Group Code",
      "db": "",
      "values": "",
      "remarks": ""
@@ -581,7 +581,7 @@
     {
      "name": "Rule Group Name",
      "type": "Alphanumeric",
-     "ui": "Input Rule Group Name (shown filled with the selected record's values)",
+     "ui": "Input Rule Group Name",
      "db": "",
      "values": "",
      "remarks": ""
@@ -589,23 +589,23 @@
     {
      "name": "Rule Object",
      "type": "Auto Populate",
-     "ui": "Select the Rule Object (existing object / view) from the list",
+     "ui": "Select Rule Object",
      "db": "",
      "values": "",
-     "remarks": "Placeholder \"Select Rule Object\""
+     "remarks": ""
     },
     {
      "name": "Object Key Column",
      "type": "Auto Populate",
-     "ui": "Based on selected Rule Object, select the related key column from the list",
+     "ui": "Select Object Key Column of the selected Rule Object",
      "db": "",
      "values": "",
-     "remarks": "Placeholder \"Select Object Key Column\""
+     "remarks": ""
     },
     {
      "name": "Remarks",
      "type": "Alphanumeric",
-     "ui": "Input Remarks for the Rule Group",
+     "ui": "Input Remarks",
      "db": "",
      "values": "",
      "remarks": ""
@@ -613,15 +613,15 @@
     {
      "name": "Help (? icon)",
      "type": "Icon",
-     "ui": "Shows help text for the field next to it",
+     "ui": "Shows the help text of the field",
      "db": "",
      "values": "",
-     "remarks": "One beside each field label"
+     "remarks": ""
     },
     {
      "name": "Object Default Condition",
      "type": "Text Area",
-     "ui": "Input the default where condition directly, or build it with the Edit Process icon",
+     "ui": "Input Object Default Condition or build it using Edit Process",
      "db": "",
      "values": "",
      "remarks": ""
@@ -629,7 +629,7 @@
     {
      "name": "Edit Process",
      "type": "Icon",
-     "ui": "Opens the condition builder to build the where condition from the Rule Object's columns",
+     "ui": "Opens the condition builder to build the Object Default Condition",
      "db": "",
      "values": "",
      "remarks": ""
@@ -637,7 +637,7 @@
     {
      "name": "Created By",
      "type": "Display Item",
-     "ui": "User who created the record",
+     "ui": "User who created the Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -645,7 +645,7 @@
     {
      "name": "Created On",
      "type": "Display Item",
-     "ui": "Date and time the record was created (dd/MM/yyyy HH:mm:ss)",
+     "ui": "Date and time the Rule Group was created",
      "db": "",
      "values": "",
      "remarks": ""
@@ -653,7 +653,7 @@
     {
      "name": "Modified By",
      "type": "Display Item",
-     "ui": "User who last modified the record",
+     "ui": "User who last modified the Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -661,7 +661,7 @@
     {
      "name": "Modified On",
      "type": "Display Item",
-     "ui": "Date and time the record was last modified (dd/MM/yyyy HH:mm:ss)",
+     "ui": "Date and time the Rule Group was last modified",
      "db": "",
      "values": "",
      "remarks": ""
@@ -669,7 +669,7 @@
     {
      "name": "Submit",
      "type": "Button",
-     "ui": "Saves the changes to the selected Rule Group",
+     "ui": "After changing the column values, saves the selected Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -677,7 +677,7 @@
     {
      "name": "Close (× icon)",
      "type": "Icon",
-     "ui": "Closes the Rule Groups pop-up without saving",
+     "ui": "Closes the Rule Groups pop-up",
      "db": "",
      "values": "",
      "remarks": ""
@@ -690,7 +690,7 @@
     {
      "name": "Alert message",
      "type": "Display Item",
-     "ui": "Asks the user to confirm the delete",
+     "ui": "Confirmation message to delete the Rule Group",
      "db": "",
      "values": "\"Are you sure you want to delete this record?\"",
      "remarks": ""
@@ -719,7 +719,7 @@
     {
      "name": "Rule Group Code",
      "type": "Alphanumeric",
-     "ui": "Input Rule Group Code (shown filled with the copied record's values)",
+     "ui": "Input Rule Group Code",
      "db": "",
      "values": "",
      "remarks": ""
@@ -727,7 +727,7 @@
     {
      "name": "Rule Group Name",
      "type": "Alphanumeric",
-     "ui": "Input Rule Group Name (shown filled with the copied record's values)",
+     "ui": "Input Rule Group Name",
      "db": "",
      "values": "",
      "remarks": ""
@@ -735,23 +735,23 @@
     {
      "name": "Rule Object",
      "type": "Auto Populate",
-     "ui": "Select the Rule Object (existing object / view) from the list",
+     "ui": "Select Rule Object",
      "db": "",
      "values": "",
-     "remarks": "Placeholder \"Select Rule Object\""
+     "remarks": ""
     },
     {
      "name": "Object Key Column",
      "type": "Auto Populate",
-     "ui": "Based on selected Rule Object, select the related key column from the list",
+     "ui": "Select Object Key Column of the selected Rule Object",
      "db": "",
      "values": "",
-     "remarks": "Placeholder \"Select Object Key Column\""
+     "remarks": ""
     },
     {
      "name": "Remarks",
      "type": "Alphanumeric",
-     "ui": "Input Remarks for the Rule Group",
+     "ui": "Input Remarks",
      "db": "",
      "values": "",
      "remarks": ""
@@ -759,15 +759,15 @@
     {
      "name": "Help (? icon)",
      "type": "Icon",
-     "ui": "Shows help text for the field next to it",
+     "ui": "Shows the help text of the field",
      "db": "",
      "values": "",
-     "remarks": "One beside each field label"
+     "remarks": ""
     },
     {
      "name": "Object Default Condition",
      "type": "Text Area",
-     "ui": "Input the default where condition directly, or build it with the Edit Process icon",
+     "ui": "Input Object Default Condition or build it using Edit Process",
      "db": "",
      "values": "",
      "remarks": ""
@@ -775,7 +775,7 @@
     {
      "name": "Edit Process",
      "type": "Icon",
-     "ui": "Opens the condition builder to build the where condition from the Rule Object's columns",
+     "ui": "Opens the condition builder to build the Object Default Condition",
      "db": "",
      "values": "",
      "remarks": ""
@@ -783,23 +783,23 @@
     {
      "name": "Created By",
      "type": "Display Item",
-     "ui": "User who created the record",
+     "ui": "User who created the Rule Group",
      "db": "",
      "values": "",
-     "remarks": "Shown from the copied record"
+     "remarks": ""
     },
     {
      "name": "Created On",
      "type": "Display Item",
-     "ui": "Date and time the record was created (dd/MM/yyyy HH:mm:ss)",
+     "ui": "Date and time the Rule Group was created",
      "db": "",
      "values": "",
-     "remarks": "Shown from the copied record"
+     "remarks": ""
     },
     {
      "name": "Modified By",
      "type": "Display Item",
-     "ui": "User who last modified the record",
+     "ui": "User who last modified the Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -807,7 +807,7 @@
     {
      "name": "Modified On",
      "type": "Display Item",
-     "ui": "Date and time the record was last modified (dd/MM/yyyy HH:mm:ss)",
+     "ui": "Date and time the Rule Group was last modified",
      "db": "",
      "values": "",
      "remarks": ""
@@ -815,7 +815,7 @@
     {
      "name": "Submit",
      "type": "Button",
-     "ui": "Saves the copied values as a new Rule Group",
+     "ui": "After changing the column values, saves as a new Rule Group",
      "db": "",
      "values": "",
      "remarks": ""
@@ -823,7 +823,7 @@
     {
      "name": "Close (× icon)",
      "type": "Icon",
-     "ui": "Closes the Rule Groups pop-up without saving",
+     "ui": "Closes the Rule Groups pop-up",
      "db": "",
      "values": "",
      "remarks": ""
