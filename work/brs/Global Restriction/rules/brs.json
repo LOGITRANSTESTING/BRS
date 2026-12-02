@@ -1,0 +1,1059 @@
+{
+ "template": "template/BRS_Sample_Accept_Release.docx",
+ "company": "YANG MING MARINE TRANSPORT CORP.",
+ "module": "Global Restriction",
+ "module_line": "",
+ "function": "Rules",
+ "version": "01.01",
+ "date": "02/12/2026",
+ "history": [
+  {
+   "date": "02.12.2026",
+   "version": "V01.01",
+   "author": "Appsara",
+   "description": "Initial version created based on the confirmed screen designs"
+  }
+ ],
+ "purpose": "This document explains the purpose of Global Restriction's Global Restrictions Masters Rules details.",
+ "images": [
+  {
+   "section": "Main Screen",
+   "file": "work/brs/Global Restriction/rules/img/01_Rules_Master.png",
+   "caption": "Image I"
+  },
+  {
+   "section": "Add",
+   "file": "work/brs/Global Restriction/rules/img/02_Rule_Add_1.png",
+   "caption": "Image II"
+  },
+  {
+   "section": "Add",
+   "file": "work/brs/Global Restriction/rules/img/03_Rules_Add_Condition_Filter.png",
+   "caption": "Image III"
+  },
+  {
+   "section": "Add",
+   "file": "work/brs/Global Restriction/rules/img/04_Rules_Add_Condition_Filter1.png",
+   "caption": "Image IV"
+  },
+  {
+   "section": "Add",
+   "file": "work/brs/Global Restriction/rules/img/05_Rules_Add_Submit_Success.png",
+   "caption": "Image V"
+  },
+  {
+   "section": "Edit",
+   "file": "work/brs/Global Restriction/rules/img/06_Rules_Edit.png",
+   "caption": "Image VI"
+  },
+  {
+   "section": "Edit",
+   "file": "work/brs/Global Restriction/rules/img/07_Rules_Edit_Popup.png",
+   "caption": "Image VII"
+  },
+  {
+   "section": "Delete",
+   "file": "work/brs/Global Restriction/rules/img/08_Rules_Delete.png",
+   "caption": "Image VIII"
+  },
+  {
+   "section": "Delete",
+   "file": "work/brs/Global Restriction/rules/img/09_Rules_Delete_Alert.png",
+   "caption": "Image IX"
+  },
+  {
+   "section": "Copy",
+   "file": "work/brs/Global Restriction/rules/img/10_Rules_Copy.png",
+   "caption": "Image X"
+  },
+  {
+   "section": "Copy",
+   "file": "work/brs/Global Restriction/rules/img/11_Rules_Copy_Popup.png",
+   "caption": "Image XI"
+  }
+ ],
+ "features": [
+  {
+   "section": "Main Screen"
+  },
+  "Restriction rules can be given here which will be linked to the Rule Groups i.e., to the object.",
+  "Rule conditions can be set here; User can select the columns and conditions to build where clause.",
+  "Screen will have the following columns: Rule Code, Rule Name, Rule Group, Rule Expression, Rule Message, Rule Effective Date Type, Rule Effective from, Rule Effective To, Rule Allowed Status, Rule Contact Person, Rule Contact Email and Rule Remarks.",
+  {
+   "section": "Add"
+  },
+  "Users can enter the Rule Code and Name and select the Rule group which is already set. Then for the rule, expression can be provided along with the message.",
+  "As in Rule group, Rule expression can be entered directly, or the expression can be built from the selected rule group object. Which can be validated and saved."
+ ],
+ "events": [
+  {
+   "section": "Main Screen",
+   "event_type": "Drag and Drop",
+   "description": "Groups the data grid rows by the dragged column",
+   "triggered_when": "User drags a column header to the \"Drag a column header and drop it here to group by that column\" bar",
+   "remarks": ""
+  },
+  {
+   "section": "Main Screen",
+   "event_type": "Button Click (Paging)",
+   "description": "Moves to the first, previous, selected, next or last page",
+   "triggered_when": "User clicks a paging button or page number",
+   "remarks": ""
+  },
+  {
+   "section": "Main Screen",
+   "event_type": "On Change (Items per page)",
+   "description": "Changes the number of records shown per page",
+   "triggered_when": "User selects a value in the Items per page drop down",
+   "remarks": ""
+  },
+  {
+   "section": "Main Screen",
+   "event_type": "Icon Click (Close)",
+   "description": "Closes the Rules tab",
+   "triggered_when": "User clicks × on the Rules tab",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click (Add)",
+   "description": "Opens the Rules pop-up to add a new Rule",
+   "triggered_when": "User clicks Add",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Icon Click (Edit Process)",
+   "description": "Opens the condition builder to build the Rule Expression",
+   "triggered_when": "User clicks the Edit Process icon",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click (AND / OR)",
+   "description": "Joins the filters with AND or OR",
+   "triggered_when": "User clicks AND or OR",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click (Add Filter)",
+   "description": "Adds a new filter",
+   "triggered_when": "User clicks Add Filter",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click (Add Group)",
+   "description": "Adds a new group",
+   "triggered_when": "User clicks Add Group",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Icon Click (Remove)",
+   "description": "Removes the group",
+   "triggered_when": "User clicks the × icon of the group",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click (View)",
+   "description": "Shows the built condition in the expression panel",
+   "triggered_when": "User clicks View",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click (Validate)",
+   "description": "Validates the built condition; if valid it can be saved",
+   "triggered_when": "User clicks Validate after building the condition",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click (Return)",
+   "description": "Returns to the Rules pop-up",
+   "triggered_when": "User clicks Return",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click (Submit)",
+   "description": "Saves the new Rule",
+   "triggered_when": "User clicks Submit after input all the column values",
+   "remarks": "\"Record inserted successfully\""
+  },
+  {
+   "section": "Add",
+   "event_type": "Icon Click (Close)",
+   "description": "Closes the Rules pop-up",
+   "triggered_when": "User clicks × on the pop-up",
+   "remarks": ""
+  },
+  {
+   "section": "Edit",
+   "event_type": "Icon Click (Edit)",
+   "description": "Opens the Rules pop-up to edit the selected Rule",
+   "triggered_when": "User clicks the Edit icon of a Rule",
+   "remarks": ""
+  },
+  {
+   "section": "Edit",
+   "event_type": "Button Click (Submit)",
+   "description": "Saves the selected Rule",
+   "triggered_when": "User clicks Submit after changing the column values",
+   "remarks": ""
+  },
+  {
+   "section": "Delete",
+   "event_type": "Icon Click (Delete)",
+   "description": "Shows the delete confirmation alert",
+   "triggered_when": "User clicks the Delete icon of a Rule",
+   "remarks": "\"Are you sure you want to delete this record?\""
+  },
+  {
+   "section": "Delete",
+   "event_type": "Button Click (Ok)",
+   "description": "Deletes the selected Rule",
+   "triggered_when": "User clicks Ok in the confirmation alert",
+   "remarks": ""
+  },
+  {
+   "section": "Delete",
+   "event_type": "Button Click (Cancel)",
+   "description": "Closes the alert without deleting",
+   "triggered_when": "User clicks Cancel in the confirmation alert",
+   "remarks": ""
+  },
+  {
+   "section": "Copy",
+   "event_type": "Icon Click (Copy)",
+   "description": "Opens the Rules pop-up with the values of the selected Rule",
+   "triggered_when": "User clicks the Copy icon of a Rule",
+   "remarks": ""
+  },
+  {
+   "section": "Copy",
+   "event_type": "Button Click (Submit)",
+   "description": "Saves as a new Rule",
+   "triggered_when": "User clicks Submit after changing the column values",
+   "remarks": ""
+  }
+ ],
+ "search_title": "",
+ "search": [],
+ "display_title": "",
+ "drop_display": false,
+ "display": [],
+ "extra_tables": [],
+ "tables": [
+  {
+   "title": "Main Screen",
+   "rows": [
+    {
+     "name": "Add",
+     "type": "Button",
+     "ui": "Opens the Rules pop-up to add a new Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Edit",
+     "type": "Icon",
+     "ui": "Opens the Rules pop-up to edit the selected Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Delete",
+     "type": "Icon",
+     "ui": "Deletes the selected Rule after confirmation",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Copy",
+     "type": "Icon",
+     "ui": "Opens the Rules pop-up with the values of the selected Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Code",
+     "type": "Display Item",
+     "ui": "Rule Code of the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Name",
+     "type": "Display Item",
+     "ui": "Rule Name of the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group",
+     "type": "Display Item",
+     "ui": "Rule Group of the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Expression",
+     "type": "Display Item",
+     "ui": "Rule Expression of the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Message",
+     "type": "Display Item",
+     "ui": "Rule Message of the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Effective Date Type",
+     "type": "Display Item",
+     "ui": "Rule Effective Date Type of the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Effective From",
+     "type": "Display Item",
+     "ui": "Rule Effective From date of the Rule",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy"
+    },
+    {
+     "name": "Rule Effective To",
+     "type": "Display Item",
+     "ui": "Rule Effective To date of the Rule",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy"
+    },
+    {
+     "name": "Rule Allowed Status",
+     "type": "Display Item",
+     "ui": "Rule Allowed Status of the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Contact Person",
+     "type": "Display Item",
+     "ui": "Rule Contact Person of the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Contact Email",
+     "type": "Display Item",
+     "ui": "Rule Contact Email of the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Remarks",
+     "type": "Display Item",
+     "ui": "Rule Remarks of the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created By",
+     "type": "Display Item",
+     "ui": "User who created the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule was created",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy HH:mm:ss"
+    },
+    {
+     "name": "Modified By",
+     "type": "Display Item",
+     "ui": "User who last modified the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule was last modified",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy HH:mm:ss"
+    },
+    {
+     "name": "Paging",
+     "type": "Button",
+     "ui": "Moves to the first, previous, selected, next or last page",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Items per page",
+     "type": "Single Select Drop Down",
+     "ui": "Select items per page manually from drop down list",
+     "db": "",
+     "values": "25",
+     "remarks": "Default 25"
+    }
+   ]
+  },
+  {
+   "title": "Add",
+   "rows": []
+  },
+  {
+   "title": "Rules Pop-up",
+   "level": 3,
+   "rows": [
+    {
+     "name": "Rule Code",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Name",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Name",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group",
+     "type": "Auto Populate",
+     "ui": "Select Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Group Key Table",
+     "type": "Display Item",
+     "ui": "Group Key Table of the selected Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Message",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Message",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Effective Date Type",
+     "type": "Single Select Drop Down",
+     "ui": "Select Rule Effective Date Type manually from drop down list",
+     "db": "",
+     "values": "Onboard Date / Acceptance Date / In Date",
+     "remarks": "Default In Date"
+    },
+    {
+     "name": "Rule Effective From",
+     "type": "Date Picker",
+     "ui": "Input Rule Effective From date",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy"
+    },
+    {
+     "name": "Rule Effective To",
+     "type": "Date Picker",
+     "ui": "Input Rule Effective To date",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy"
+    },
+    {
+     "name": "Rule Allowed Status",
+     "type": "Single Select Drop Down",
+     "ui": "Select Rule Allowed Status manually from drop down list",
+     "db": "",
+     "values": "Allowed / Not Allowed / Warning",
+     "remarks": "Default Not Allowed"
+    },
+    {
+     "name": "Rule Contact Person",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Contact Person",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Contact Mail",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Contact Mail",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Remarks",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Remarks",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Help (? icon)",
+     "type": "Icon",
+     "ui": "Shows the help text of the field",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Expression",
+     "type": "Text Area",
+     "ui": "Input Rule Expression or build it using Edit Process",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Edit Process",
+     "type": "Icon",
+     "ui": "Opens the condition builder to build the Rule Expression",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created By",
+     "type": "Display Item",
+     "ui": "User who created the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule was created",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified By",
+     "type": "Display Item",
+     "ui": "User who last modified the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule was last modified",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Submit",
+     "type": "Button",
+     "ui": "After input all the column values, saves the new Rule",
+     "db": "",
+     "values": "",
+     "remarks": "\"Record inserted successfully\""
+    },
+    {
+     "name": "Close (× icon)",
+     "type": "Icon",
+     "ui": "Closes the Rules pop-up",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ]
+  },
+  {
+   "title": "Condition Builder",
+   "level": 3,
+   "rows": [
+    {
+     "name": "AND / OR",
+     "type": "Button",
+     "ui": "Select AND or OR to join the filters",
+     "db": "",
+     "values": "AND / OR",
+     "remarks": ""
+    },
+    {
+     "name": "Add Filter",
+     "type": "Button",
+     "ui": "Adds a new filter",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Add Group",
+     "type": "Button",
+     "ui": "Adds a new group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Remove (× icon)",
+     "type": "Icon",
+     "ui": "Removes the group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "View",
+     "type": "Button",
+     "ui": "Shows the built condition",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Expression Panel",
+     "type": "Display Item",
+     "ui": "Built condition",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Return",
+     "type": "Button",
+     "ui": "Returns to the Rules pop-up",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Validate",
+     "type": "Button",
+     "ui": "Validates the built condition; if valid it can be saved",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ]
+  },
+  {
+   "title": "Edit",
+   "rows": [
+    {
+     "name": "Rule Code",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Name",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Name",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group",
+     "type": "Auto Populate",
+     "ui": "Select Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Group Key Table",
+     "type": "Display Item",
+     "ui": "Group Key Table of the selected Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Message",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Message",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Effective Date Type",
+     "type": "Single Select Drop Down",
+     "ui": "Select Rule Effective Date Type manually from drop down list",
+     "db": "",
+     "values": "Onboard Date / Acceptance Date / In Date",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Effective From",
+     "type": "Date Picker",
+     "ui": "Input Rule Effective From date",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy"
+    },
+    {
+     "name": "Rule Effective To",
+     "type": "Date Picker",
+     "ui": "Input Rule Effective To date",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy"
+    },
+    {
+     "name": "Rule Allowed Status",
+     "type": "Single Select Drop Down",
+     "ui": "Select Rule Allowed Status manually from drop down list",
+     "db": "",
+     "values": "Allowed / Not Allowed / Warning",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Contact Person",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Contact Person",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Contact Mail",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Contact Mail",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Remarks",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Remarks",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Help (? icon)",
+     "type": "Icon",
+     "ui": "Shows the help text of the field",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Expression",
+     "type": "Text Area",
+     "ui": "Input Rule Expression or build it using Edit Process",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Edit Process",
+     "type": "Icon",
+     "ui": "Opens the condition builder to build the Rule Expression",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created By",
+     "type": "Display Item",
+     "ui": "User who created the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule was created",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified By",
+     "type": "Display Item",
+     "ui": "User who last modified the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule was last modified",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Submit",
+     "type": "Button",
+     "ui": "After changing the column values, saves the selected Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Close (× icon)",
+     "type": "Icon",
+     "ui": "Closes the Rules pop-up",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ]
+  },
+  {
+   "title": "Delete",
+   "rows": [
+    {
+     "name": "Alert message",
+     "type": "Display Item",
+     "ui": "Confirmation message to delete the Rule",
+     "db": "",
+     "values": "\"Are you sure you want to delete this record?\"",
+     "remarks": ""
+    },
+    {
+     "name": "Ok",
+     "type": "Button",
+     "ui": "Deletes the selected Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Cancel",
+     "type": "Button",
+     "ui": "Closes the alert without deleting",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ]
+  },
+  {
+   "title": "Copy",
+   "rows": [
+    {
+     "name": "Rule Code",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Name",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Name",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group",
+     "type": "Auto Populate",
+     "ui": "Select Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Group Key Table",
+     "type": "Display Item",
+     "ui": "Group Key Table of the selected Rule Group",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Message",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Message",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Effective Date Type",
+     "type": "Single Select Drop Down",
+     "ui": "Select Rule Effective Date Type manually from drop down list",
+     "db": "",
+     "values": "Onboard Date / Acceptance Date / In Date",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Effective From",
+     "type": "Date Picker",
+     "ui": "Input Rule Effective From date",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy"
+    },
+    {
+     "name": "Rule Effective To",
+     "type": "Date Picker",
+     "ui": "Input Rule Effective To date",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy"
+    },
+    {
+     "name": "Rule Allowed Status",
+     "type": "Single Select Drop Down",
+     "ui": "Select Rule Allowed Status manually from drop down list",
+     "db": "",
+     "values": "Allowed / Not Allowed / Warning",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Contact Person",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Contact Person",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Contact Mail",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Contact Mail",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Remarks",
+     "type": "Alphanumeric",
+     "ui": "Input Rule Remarks",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Help (? icon)",
+     "type": "Icon",
+     "ui": "Shows the help text of the field",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Expression",
+     "type": "Text Area",
+     "ui": "Input Rule Expression or build it using Edit Process",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Edit Process",
+     "type": "Icon",
+     "ui": "Opens the condition builder to build the Rule Expression",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created By",
+     "type": "Display Item",
+     "ui": "User who created the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule was created",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified By",
+     "type": "Display Item",
+     "ui": "User who last modified the Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule was last modified",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Submit",
+     "type": "Button",
+     "ui": "After changing the column values, saves as a new Rule",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Close (× icon)",
+     "type": "Icon",
+     "ui": "Closes the Rules pop-up",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ]
+  }
+ ],
+ "possible_values_column": false,
+ "references": [],
+ "assumptions": []
+}

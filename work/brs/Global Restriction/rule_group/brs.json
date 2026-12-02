@@ -250,7 +250,7 @@
  "extra_tables": [],
  "tables": [
   {
-   "title": "Main Screen - Data Grid",
+   "title": "Main Screen",
    "rows": [
     {
      "name": "Add",
@@ -387,7 +387,7 @@
    "rows": []
   },
   {
-   "title": "Add - Rule Groups Pop-up",
+   "title": "Rule Groups Pop-up",
    "level": 3,
    "rows": [
     {
@@ -505,7 +505,7 @@
    ]
   },
   {
-   "title": "Add - Condition Builder",
+   "title": "Condition Builder",
    "level": 3,
    "rows": [
     {
@@ -575,7 +575,7 @@
    ]
   },
   {
-   "title": "Edit - Rule Groups Pop-up",
+   "title": "Edit",
    "rows": [
     {
      "name": "Rule Group Code",
@@ -692,7 +692,7 @@
    ]
   },
   {
-   "title": "Delete - Alert",
+   "title": "Delete",
    "rows": [
     {
      "name": "Alert message",
@@ -721,7 +721,7 @@
    ]
   },
   {
-   "title": "Copy - Rule Groups Pop-up",
+   "title": "Copy",
    "rows": [
     {
      "name": "Rule Group Code",
