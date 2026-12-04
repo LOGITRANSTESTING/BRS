@@ -25,6 +25,8 @@ Reply in plain text only. When the user shares a plan, engage with it as it stan
 - **Show every image as soon as it exists:**
   - in VS Code, the tools open previews;
   - on github.com, commit it to `output/previews/brs_<manual>_<fn>/` and show it in the reply.
+- **HARD RULE - follow the house rules, never improvise:** before writing any row, read `references/column-rules.md` and the matching rows of the earlier BRSs (`work/brs/*/*/brs.json`) and word every column the same way (UI Validation: "Input X", "Select X ...", "X of the <record>", "User who created the <record>", "Closes the ... pop-up"). No extra notes in brackets, no placeholders, tooltips or guesses; nothing that is not on the screen or in the source document (settled on Global Restriction - Rule Group).
+- **HARD RULE - show every table in chat:** every table written (2.1 text, each 2.2 events table, each 3.x table), and every change to one, is shown in full in the chat reply, row by row, before and after it goes into brs.json or the .docx. Never write or build a table the user has not seen (settled on Global Restriction - Rule Group).
 - **One BRS at a time, table by table, with questions.** Never bulk-generate. The user wants to understand what goes in the document.
 - **Progress log, so a lost connection loses nothing:** keep `work/brs/<manual>/PROGRESS.md`. After every step, decision or user answer, add a dated line (function, step, what was done or decided, the next step), then commit and push it with the work files. At session start, if the log exists, read it first, tell the user where we stopped, and carry on from there.
 

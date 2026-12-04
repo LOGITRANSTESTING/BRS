@@ -73,3 +73,7 @@ These are the house item types, settled by the user on Voyage Update (depot cros
 - `events` rows: event_type, description, triggered_when, remarks
 
 - Event Type "Icon Click (<icon name>)": a grid icon that opens a pop-up, named as the pop-up's title, e.g. "Icon Click (Container History Arrangement icon)" (settled on Container Redelivery). 2.2 may be split per radio button selection (2.2.1 Offhire Instruct, 2.2.2 Pre sales Instruct, 2.2.3 Arrange) via the events "section" key.
+
+- Remarks never mention tooltips (e.g. Tooltip "Edit Process") or the "-" shown in empty display fields (e.g. "\"-\" for a new record") - in tables and in 2.2 events (settled on Global Restriction - Rule Group).
+- 2.2 events: control name goes in the Event Type brackets ("Button Click (Submit)"), never as a "Submit:" prefix in Description; each alert button (Ok / Cancel, Yes / No) is its own row; Remarks only hold a message shown on screen (no defaults such as "Default 25"); Description wording matches the 3.x UI Validation of the same item. "Drag and Drop" is the Event Type for the grid group-by bar (settled on Global Restriction - Rule Group).
+- 3.x headings for master screens with Add / Edit / Delete / Copy: 3.1 Main Screen, 3.2 Add (3.2.1 <Screen> Pop-up, 3.2.2 Condition Builder), 3.3 Edit, 3.4 Delete, 3.5 Copy - no "- Data Grid" / "- Pop-up" / "- Alert" suffix (settled on Global Restriction - Rule Group / Rules).

@@ -1,0 +1,1010 @@
+{
+ "template": "template/BRS_Sample_Accept_Release.docx",
+ "company": "YANG MING MARINE TRANSPORT CORP.",
+ "module": "Global Restriction",
+ "module_line": "",
+ "function": "Rule Criteria",
+ "version": "01.01",
+ "date": "02/12/2026",
+ "history": [
+  {
+   "date": "02.12.2026",
+   "version": "V01.01",
+   "author": "Appsara",
+   "description": "Initial version created based on the confirmed screen designs"
+  }
+ ],
+ "purpose": "This document explains the purpose of Global Restriction's Global Restrictions Masters Rule Criteria details.",
+ "images": [
+  {
+   "section": "Main Screen",
+   "file": "work/brs/Global Restriction/rule_criteria/img/01_Rule_Criteria_Master.png",
+   "caption": "Image I"
+  },
+  {
+   "section": "Add",
+   "file": "work/brs/Global Restriction/rule_criteria/img/02_Rule_Criteria_Add.png",
+   "caption": "Image II"
+  },
+  {
+   "section": "Add",
+   "file": "work/brs/Global Restriction/rule_criteria/img/03_Rule_Criteria_Add_Submit.png",
+   "caption": "Image III"
+  },
+  {
+   "section": "Add",
+   "file": "work/brs/Global Restriction/rule_criteria/img/04_Rule_Criteria_Add_Submit_Success.png",
+   "caption": "Image IV"
+  },
+  {
+   "section": "Edit",
+   "file": "work/brs/Global Restriction/rule_criteria/img/05_Rule_Criteria_Edit.png",
+   "caption": "Image V"
+  },
+  {
+   "section": "Edit",
+   "file": "work/brs/Global Restriction/rule_criteria/img/06_Rule_Criteria_Edit_Popup.png",
+   "caption": "Image VI"
+  },
+  {
+   "section": "Delete",
+   "file": "work/brs/Global Restriction/rule_criteria/img/07_Rule_Criteria_Delete.png",
+   "caption": "Image VII"
+  },
+  {
+   "section": "Delete",
+   "file": "work/brs/Global Restriction/rule_criteria/img/08_Rule_Criteria_Delete_Alert.png",
+   "caption": "Image VIII"
+  },
+  {
+   "section": "Copy",
+   "file": "work/brs/Global Restriction/rule_criteria/img/09_Rule_Criteria_Copy.png",
+   "caption": "Image IX"
+  },
+  {
+   "section": "Copy",
+   "file": "work/brs/Global Restriction/rule_criteria/img/10_Rule_Criteria_Copy_Popup.png",
+   "caption": "Image X"
+  }
+ ],
+ "features": [
+  {
+   "section": "Main Screen"
+  },
+  "Additional conditions like Country / Service Loop / Operator / Trade for which the rule to be applied can be linked here.",
+  "Service Loop / Operator / Trade / QC level / Online QC fields are added here to incorporate the existing restrictions in the future",
+  "Rule Mode and Value Type Columns will be with the following values. Based on the Value Type, Value column will be decoded.",
+  "Rule Mode will have the following values: Export, Import, FROB, Transshipment and Transit.",
+  "Value Type will have the following values: Country, Port, Location, Terminal and Hub.",
+  "QC Level: D – Documentation, B- Booking, O - Both",
+  "Online QC: Y-Yes (before save), N – No (Batch QC)",
+  {
+   "section": "Copy"
+  },
+  "Copy Function for Rule Criteria will be provided to copy existing and modify."
+ ],
+ "events": [
+  {
+   "section": "Main Screen",
+   "event_type": "Drag and Drop",
+   "description": "Groups the data grid rows by the dragged column",
+   "triggered_when": "User drags a column header to the \"Drag a column header and drop it here to group by that column\" bar",
+   "remarks": ""
+  },
+  {
+   "section": "Main Screen",
+   "event_type": "Button Click (Paging)",
+   "description": "Moves to the first, previous, selected, next or last page",
+   "triggered_when": "User clicks a paging button or page number",
+   "remarks": ""
+  },
+  {
+   "section": "Main Screen",
+   "event_type": "On Change (Items per page)",
+   "description": "Changes the number of records shown per page",
+   "triggered_when": "User selects a value in the Items per page drop down",
+   "remarks": ""
+  },
+  {
+   "section": "Main Screen",
+   "event_type": "Icon Click (Close)",
+   "description": "Closes the Rule Criteria tab",
+   "triggered_when": "User clicks × on the Rule Criteria tab",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click (Add)",
+   "description": "Opens the Rule Criteria pop-up to add a new Rule Criteria",
+   "triggered_when": "User clicks Add",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "On Change (Rule Code)",
+   "description": "Shows the Rule and Rule Group details of the selected Rule Code",
+   "triggered_when": "User selects a Rule Code",
+   "remarks": ""
+  },
+  {
+   "section": "Add",
+   "event_type": "Button Click (Submit)",
+   "description": "Saves the new Rule Criteria",
+   "triggered_when": "User clicks Submit after input all the column values",
+   "remarks": "\"Record inserted successfully\""
+  },
+  {
+   "section": "Add",
+   "event_type": "Icon Click (Close)",
+   "description": "Closes the Rule Criteria pop-up",
+   "triggered_when": "User clicks × on the pop-up",
+   "remarks": ""
+  },
+  {
+   "section": "Edit",
+   "event_type": "Icon Click (Edit)",
+   "description": "Opens the Rule Criteria pop-up to edit the selected Rule Criteria",
+   "triggered_when": "User clicks the Edit icon of a Rule Criteria",
+   "remarks": ""
+  },
+  {
+   "section": "Edit",
+   "event_type": "Button Click (Submit)",
+   "description": "Saves the selected Rule Criteria",
+   "triggered_when": "User clicks Submit after changing the column values",
+   "remarks": ""
+  },
+  {
+   "section": "Delete",
+   "event_type": "Icon Click (Delete)",
+   "description": "Shows the delete confirmation alert",
+   "triggered_when": "User clicks the Delete icon of a Rule Criteria",
+   "remarks": "\"Are you sure you want to delete this record?\""
+  },
+  {
+   "section": "Delete",
+   "event_type": "Button Click (Ok)",
+   "description": "Deletes the selected Rule Criteria",
+   "triggered_when": "User clicks Ok in the confirmation alert",
+   "remarks": ""
+  },
+  {
+   "section": "Delete",
+   "event_type": "Button Click (Cancel)",
+   "description": "Closes the alert without deleting",
+   "triggered_when": "User clicks Cancel in the confirmation alert",
+   "remarks": ""
+  },
+  {
+   "section": "Copy",
+   "event_type": "Icon Click (Copy)",
+   "description": "Opens the Rule Criteria pop-up with the values of the selected Rule Criteria",
+   "triggered_when": "User clicks the Copy icon of a Rule Criteria",
+   "remarks": ""
+  },
+  {
+   "section": "Copy",
+   "event_type": "Button Click (Submit)",
+   "description": "Saves as a new Rule Criteria",
+   "triggered_when": "User clicks Submit after changing the column values",
+   "remarks": ""
+  }
+ ],
+ "search_title": "",
+ "search": [],
+ "display_title": "",
+ "drop_display": false,
+ "display": [],
+ "extra_tables": [],
+ "tables": [
+  {
+   "title": "Main Screen",
+   "rows": [
+    {
+     "name": "Add",
+     "type": "Button",
+     "ui": "Opens the Rule Criteria pop-up to add a new Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Edit",
+     "type": "Icon",
+     "ui": "Opens the Rule Criteria pop-up to edit the selected Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Delete",
+     "type": "Icon",
+     "ui": "Deletes the selected Rule Criteria after confirmation",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Copy",
+     "type": "Icon",
+     "ui": "Opens the Rule Criteria pop-up with the values of the selected Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Country",
+     "type": "Display Item",
+     "ui": "Country of the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Mode",
+     "type": "Display Item",
+     "ui": "Mode of the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Value Type",
+     "type": "Display Item",
+     "ui": "Value Type of the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Values",
+     "type": "Display Item",
+     "ui": "Values of the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Code",
+     "type": "Display Item",
+     "ui": "Rule Code of the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group Code",
+     "type": "Display Item",
+     "ui": "Rule Group Code of the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Service Loop",
+     "type": "Display Item",
+     "ui": "Service Loop of the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Operator",
+     "type": "Display Item",
+     "ui": "Operator of the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "HQ Trade Lane",
+     "type": "Display Item",
+     "ui": "HQ Trade Lane of the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "QC Level",
+     "type": "Display Item",
+     "ui": "QC Level of the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Online QC",
+     "type": "Display Item",
+     "ui": "Online QC of the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Remarks",
+     "type": "Display Item",
+     "ui": "Remarks of the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created By",
+     "type": "Display Item",
+     "ui": "User who created the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule Criteria was created",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy HH:mm:ss"
+    },
+    {
+     "name": "Modified By",
+     "type": "Display Item",
+     "ui": "User who last modified the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule Criteria was last modified",
+     "db": "",
+     "values": "",
+     "remarks": "dd/MM/yyyy HH:mm:ss"
+    },
+    {
+     "name": "Paging",
+     "type": "Button",
+     "ui": "Moves to the first, previous, selected, next or last page",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Items per page",
+     "type": "Single Select Drop Down",
+     "ui": "Select items per page manually from drop down list",
+     "db": "",
+     "values": "25",
+     "remarks": "Default 25"
+    }
+   ]
+  },
+  {
+   "title": "Add",
+   "rows": []
+  },
+  {
+   "title": "Rule Criteria Pop-up",
+   "rows": [
+    {
+     "name": "Country",
+     "type": "Auto Populate",
+     "ui": "Select Country",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Mode",
+     "type": "Single Select Drop Down",
+     "ui": "Select Mode manually from drop down list",
+     "db": "",
+     "values": "Export / Import / FROB / Transshipment / Transit",
+     "remarks": ""
+    },
+    {
+     "name": "Value Type",
+     "type": "Single Select Drop Down",
+     "ui": "Select Value Type manually from drop down list",
+     "db": "",
+     "values": "Country / Port / Location / Terminal / Hub",
+     "remarks": ""
+    },
+    {
+     "name": "Values",
+     "type": "Alphanumeric",
+     "ui": "Input Values",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Code",
+     "type": "Auto Populate",
+     "ui": "Select Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group Code",
+     "type": "Display Item",
+     "ui": "Rule Group Code of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Service Loop",
+     "type": "Auto Populate",
+     "ui": "Select Service Loop",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Operator",
+     "type": "Auto Populate",
+     "ui": "Select Operator",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "HQ Trade Lane",
+     "type": "Auto Populate",
+     "ui": "Select HQ Trade Lane",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "QC Level",
+     "type": "Single Select Drop Down",
+     "ui": "Select QC Level manually from drop down list",
+     "db": "",
+     "values": "D – Documentation / B - Booking / O - Both",
+     "remarks": ""
+    },
+    {
+     "name": "Online QC",
+     "type": "Single Select Drop Down",
+     "ui": "Select Online QC manually from drop down list",
+     "db": "",
+     "values": "Y - Yes (before save) / N – No (Batch QC)",
+     "remarks": ""
+    },
+    {
+     "name": "Help (? icon)",
+     "type": "Icon",
+     "ui": "Shows the help text of the field",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule – Name",
+     "type": "Display Item",
+     "ui": "Rule Name of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule – Expression",
+     "type": "Display Item",
+     "ui": "Rule Expression of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group – Name",
+     "type": "Display Item",
+     "ui": "Rule Group Name of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group – Object",
+     "type": "Display Item",
+     "ui": "Rule Group Object of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group – Object Default Condition",
+     "type": "Display Item",
+     "ui": "Rule Group Object Default Condition of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Remarks",
+     "type": "Text Area",
+     "ui": "Input Remarks",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created By",
+     "type": "Display Item",
+     "ui": "User who created the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule Criteria was created",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified By",
+     "type": "Display Item",
+     "ui": "User who last modified the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule Criteria was last modified",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Submit",
+     "type": "Button",
+     "ui": "After input all the column values, saves the new Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": "\"Record inserted successfully\""
+    },
+    {
+     "name": "Close (× icon)",
+     "type": "Icon",
+     "ui": "Closes the Rule Criteria pop-up",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ],
+   "level": 3
+  },
+  {
+   "title": "Edit",
+   "rows": [
+    {
+     "name": "Country",
+     "type": "Auto Populate",
+     "ui": "Select Country",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Mode",
+     "type": "Single Select Drop Down",
+     "ui": "Select Mode manually from drop down list",
+     "db": "",
+     "values": "Export / Import / FROB / Transshipment / Transit",
+     "remarks": ""
+    },
+    {
+     "name": "Value Type",
+     "type": "Single Select Drop Down",
+     "ui": "Select Value Type manually from drop down list",
+     "db": "",
+     "values": "Country / Port / Location / Terminal / Hub",
+     "remarks": ""
+    },
+    {
+     "name": "Values",
+     "type": "Alphanumeric",
+     "ui": "Input Values",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Code",
+     "type": "Auto Populate",
+     "ui": "Select Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group Code",
+     "type": "Display Item",
+     "ui": "Rule Group Code of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Service Loop",
+     "type": "Auto Populate",
+     "ui": "Select Service Loop",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Operator",
+     "type": "Auto Populate",
+     "ui": "Select Operator",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "HQ Trade Lane",
+     "type": "Auto Populate",
+     "ui": "Select HQ Trade Lane",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "QC Level",
+     "type": "Single Select Drop Down",
+     "ui": "Select QC Level manually from drop down list",
+     "db": "",
+     "values": "D – Documentation / B - Booking / O - Both",
+     "remarks": ""
+    },
+    {
+     "name": "Online QC",
+     "type": "Single Select Drop Down",
+     "ui": "Select Online QC manually from drop down list",
+     "db": "",
+     "values": "Y - Yes (before save) / N – No (Batch QC)",
+     "remarks": ""
+    },
+    {
+     "name": "Help (? icon)",
+     "type": "Icon",
+     "ui": "Shows the help text of the field",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule – Name",
+     "type": "Display Item",
+     "ui": "Rule Name of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule – Expression",
+     "type": "Display Item",
+     "ui": "Rule Expression of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group – Name",
+     "type": "Display Item",
+     "ui": "Rule Group Name of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group – Object",
+     "type": "Display Item",
+     "ui": "Rule Group Object of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group – Object Default Condition",
+     "type": "Display Item",
+     "ui": "Rule Group Object Default Condition of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Remarks",
+     "type": "Text Area",
+     "ui": "Input Remarks",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created By",
+     "type": "Display Item",
+     "ui": "User who created the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule Criteria was created",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified By",
+     "type": "Display Item",
+     "ui": "User who last modified the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule Criteria was last modified",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Submit",
+     "type": "Button",
+     "ui": "After changing the column values, saves the selected Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Close (× icon)",
+     "type": "Icon",
+     "ui": "Closes the Rule Criteria pop-up",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ]
+  },
+  {
+   "title": "Delete",
+   "rows": [
+    {
+     "name": "Alert message",
+     "type": "Display Item",
+     "ui": "Confirmation message to delete the Rule Criteria",
+     "db": "",
+     "values": "\"Are you sure you want to delete this record?\"",
+     "remarks": ""
+    },
+    {
+     "name": "Ok",
+     "type": "Button",
+     "ui": "Deletes the selected Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Cancel",
+     "type": "Button",
+     "ui": "Closes the alert without deleting",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ]
+  },
+  {
+   "title": "Copy",
+   "rows": [
+    {
+     "name": "Country",
+     "type": "Auto Populate",
+     "ui": "Select Country",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Mode",
+     "type": "Single Select Drop Down",
+     "ui": "Select Mode manually from drop down list",
+     "db": "",
+     "values": "Export / Import / FROB / Transshipment / Transit",
+     "remarks": ""
+    },
+    {
+     "name": "Value Type",
+     "type": "Single Select Drop Down",
+     "ui": "Select Value Type manually from drop down list",
+     "db": "",
+     "values": "Country / Port / Location / Terminal / Hub",
+     "remarks": ""
+    },
+    {
+     "name": "Values",
+     "type": "Alphanumeric",
+     "ui": "Input Values",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Code",
+     "type": "Auto Populate",
+     "ui": "Select Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group Code",
+     "type": "Display Item",
+     "ui": "Rule Group Code of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Service Loop",
+     "type": "Auto Populate",
+     "ui": "Select Service Loop",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Operator",
+     "type": "Auto Populate",
+     "ui": "Select Operator",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "HQ Trade Lane",
+     "type": "Auto Populate",
+     "ui": "Select HQ Trade Lane",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "QC Level",
+     "type": "Single Select Drop Down",
+     "ui": "Select QC Level manually from drop down list",
+     "db": "",
+     "values": "D – Documentation / B - Booking / O - Both",
+     "remarks": ""
+    },
+    {
+     "name": "Online QC",
+     "type": "Single Select Drop Down",
+     "ui": "Select Online QC manually from drop down list",
+     "db": "",
+     "values": "Y - Yes (before save) / N – No (Batch QC)",
+     "remarks": ""
+    },
+    {
+     "name": "Help (? icon)",
+     "type": "Icon",
+     "ui": "Shows the help text of the field",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule – Name",
+     "type": "Display Item",
+     "ui": "Rule Name of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule – Expression",
+     "type": "Display Item",
+     "ui": "Rule Expression of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group – Name",
+     "type": "Display Item",
+     "ui": "Rule Group Name of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group – Object",
+     "type": "Display Item",
+     "ui": "Rule Group Object of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Rule Group – Object Default Condition",
+     "type": "Display Item",
+     "ui": "Rule Group Object Default Condition of the selected Rule Code",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Remarks",
+     "type": "Text Area",
+     "ui": "Input Remarks",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created By",
+     "type": "Display Item",
+     "ui": "User who created the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Created On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule Criteria was created",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified By",
+     "type": "Display Item",
+     "ui": "User who last modified the Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Modified On",
+     "type": "Display Item",
+     "ui": "Date and time the Rule Criteria was last modified",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Submit",
+     "type": "Button",
+     "ui": "After changing the column values, saves as a new Rule Criteria",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    },
+    {
+     "name": "Close (× icon)",
+     "type": "Icon",
+     "ui": "Closes the Rule Criteria pop-up",
+     "db": "",
+     "values": "",
+     "remarks": ""
+    }
+   ]
+  }
+ ],
+ "possible_values_column": false,
+ "references": [],
+ "assumptions": []
+}
